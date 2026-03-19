@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Verified Lawyers — DekhLaw — DekhLaw</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/design-system.css">
+</head>
+<body>
+<div id="dl-nav-root"></div>
+
+<section class="lawyers-page-hero">
+  <div class="lawyers-hero-bg"></div>
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-7" data-aos="fade-right">
+        <p class="lawyers-hero-eyebrow"><i class="bi bi-patch-check-fill me-2"></i>Verified Advocates Across India</p>
+        <h1 class="lawyers-hero-title">Find the Right<br>Lawyer for Your Case</h1>
+        <p class="lawyers-hero-sub">Browse 15,000+ enrolled advocates by practice area, city, and experience. Every lawyer is Bar Council verified.</p>
+      </div>
+      <div class="col-lg-5 d-none d-lg-block" data-aos="fade-left" data-aos-delay="150">
+        <div class="lawyers-hero-img-wrap">
+          <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?q=80&w=700&auto=format&fit=crop" class="lawyers-hero-img" alt="Verified Lawyers">
+          <div class="lawyers-hero-badge"><i class="bi bi-shield-lock-fill"></i> Bar Council Verified</div>
+        </div>
+      </div>
+    </div>
+    <!-- Filter pills with icons -->
+    <div class="lawyers-filters" data-aos="fade-up" data-aos-delay="200">
+      <span class="filter-pill-icon active" data-filter="all"><i class="bi bi-grid-fill"></i> All Lawyers</span>
+      <span class="filter-pill-icon" data-filter="criminal"><i class="bi bi-shield-lock-fill"></i> Criminal</span>
+      <span class="filter-pill-icon" data-filter="family"><i class="bi bi-house-heart-fill"></i> Family</span>
+      <span class="filter-pill-icon" data-filter="property"><i class="bi bi-building-fill"></i> Property</span>
+      <span class="filter-pill-icon" data-filter="corporate"><i class="bi bi-briefcase-fill"></i> Corporate</span>
+      <span class="filter-pill-icon" data-filter="civil"><i class="bi bi-balance-scale"></i> Civil</span>
+    </div>
+  </div>
+</section>
+
+<section class="lawyers-grid-section">
+  <!-- Practice area visual strip -->
+  <div class="container mb-5">
+    <h2 class="section-title text-center mb-4">Browse by Practice Area</h2>
+    <div class="row g-3 justify-content-center">
+      <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="0">
+        <a href="#" class="practice-img-card">
+          <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=400&auto=format&fit=crop" alt="Criminal Law">
+          <div class="practice-img-label"><i class="bi bi-shield-lock-fill me-1"></i>Criminal</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="50">
+        <a href="#" class="practice-img-card">
+          <img src="https://images.unsplash.com/photo-1521791055366-0d553872952f?q=80&w=400&auto=format&fit=crop" alt="Family Law">
+          <div class="practice-img-label"><i class="bi bi-house-heart-fill me-1"></i>Family</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="100">
+        <a href="#" class="practice-img-card">
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=400&auto=format&fit=crop" alt="Property Law">
+          <div class="practice-img-label"><i class="bi bi-building-fill me-1"></i>Property</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="150">
+        <a href="#" class="practice-img-card">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=400&auto=format&fit=crop" alt="Corporate Law">
+          <div class="practice-img-label"><i class="bi bi-briefcase-fill me-1"></i>Corporate</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="200">
+        <a href="#" class="practice-img-card">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=400&auto=format&fit=crop" alt="Cyber Law">
+          <div class="practice-img-label"><i class="bi bi-laptop-fill me-1"></i>Cyber Law</div>
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="250">
+        <a href="#" class="practice-img-card">
+          <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?q=80&w=400&auto=format&fit=crop" alt="Consumer Rights">
+          <div class="practice-img-label"><i class="bi bi-person-check-fill me-1"></i>Consumer</div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4" data-aos="fade-up">
+        <div class="lawyer-card-page">
+          <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" class="lawyer-image" alt="Lawyer">
+          <div class="lawyer-content">
+            <div class="lawyer-name">Adv. Riya Sharma</div>
+            <div class="lawyer-speciality">Criminal Lawyer</div>
+            <div class="lawyer-meta"><i class="bi bi-geo-alt me-1"></i>Delhi</div>
+            <div class="rating mt-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+            <a href="lawyers-profile.html" class="profile-btn">View Profile</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+        <div class="lawyer-card-page">
+          <img src="https://images.unsplash.com/photo-1616587894289-86480e533129" class="lawyer-image" alt="Lawyer">
+          <div class="lawyer-content">
+            <div class="lawyer-name">Adv. Arjun Mehta</div>
+            <div class="lawyer-speciality">Corporate Lawyer</div>
+            <div class="lawyer-meta"><i class="bi bi-geo-alt me-1"></i>Mumbai</div>
+            <div class="rating mt-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <a href="lawyers-profile.html" class="profile-btn">View Profile</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+        <div class="lawyer-card-page">
+          <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6" class="lawyer-image" alt="Lawyer">
+          <div class="lawyer-content">
+            <div class="lawyer-name">Adv. Neha Kapoor</div>
+            <div class="lawyer-speciality">Family Lawyer</div>
+            <div class="lawyer-meta"><i class="bi bi-geo-alt me-1"></i>Bangalore</div>
+            <div class="rating mt-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <a href="lawyers-profile.html" class="profile-btn">View Profile</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up">
+        <div class="lawyer-card-page">
+          <img src="https://images.unsplash.com/photo-1619699047748-de8e457a634e" class="lawyer-image" alt="Lawyer">
+          <div class="lawyer-content">
+            <div class="lawyer-name">Adv. Kunal Verma</div>
+            <div class="lawyer-speciality">Property Lawyer</div>
+            <div class="lawyer-meta"><i class="bi bi-geo-alt me-1"></i>Pune</div>
+            <div class="rating mt-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+            <a href="lawyers-profile.html" class="profile-btn">View Profile</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+        <div class="lawyer-card-page">
+          <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498b" class="lawyer-image" alt="Lawyer">
+          <div class="lawyer-content">
+            <div class="lawyer-name">Adv. Priya Singh</div>
+            <div class="lawyer-speciality">Civil Lawyer</div>
+            <div class="lawyer-meta"><i class="bi bi-geo-alt me-1"></i>Hyderabad</div>
+            <div class="rating mt-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <a href="lawyers-profile.html" class="profile-btn">View Profile</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+        <div class="lawyer-card-page">
+          <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296" class="lawyer-image" alt="Lawyer">
+          <div class="lawyer-content">
+            <div class="lawyer-name">Adv. Rahul Kapoor</div>
+            <div class="lawyer-speciality">Corporate Lawyer</div>
+            <div class="lawyer-meta"><i class="bi bi-geo-alt me-1"></i>Delhi</div>
+            <div class="rating mt-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            <a href="lawyers-profile.html" class="profile-btn">View Profile</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 extra-lawyer">
+        <div class="lawyer-card-page">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2" class="lawyer-image" alt="Lawyer">
+          <div class="lawyer-content">
+            <div class="lawyer-name">Adv. Simran Kaur</div>
+            <div class="lawyer-speciality">Labour Lawyer</div>
+            <div class="lawyer-meta"><i class="bi bi-geo-alt me-1"></i>Chandigarh</div>
+            <a href="lawyers-profile.html" class="profile-btn">View Profile</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 extra-lawyer">
+        <div class="lawyer-card-page">
+          <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39" class="lawyer-image" alt="Lawyer">
+          <div class="lawyer-content">
+            <div class="lawyer-name">Adv. Aman Gupta</div>
+            <div class="lawyer-speciality">Criminal Lawyer</div>
+            <div class="lawyer-meta"><i class="bi bi-geo-alt me-1"></i>Jaipur</div>
+            <a href="lawyers-profile.html" class="profile-btn">View Profile</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center">
+      <button class="load-more-btn">Load More Lawyers</button>
+    </div>
+  </div>
+</section>
+
+<!-- ======= FOOTER ======= -->
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <img src="images/logo.svg" alt="DekhLaw">
+        <p class="footer-brand-desc" data-i18n="footer.brand_desc">DekhLaw is a technology platform that connects you with enrolled advocates across India. Not a law firm. Does not provide legal advice.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Platform -->
+      <div>
+        <h6 class="footer-col-title" data-i18n="footer.col_platform">Platform</h6>
+        <ul class="footer-col-links">
+          <li><a href="index.html" data-i18n="footer.home">Home</a></li>
+          <li><a href="lawyers.html" data-i18n="footer.find_lawyer">Find A Lawyer</a></li>
+          <li><a href="sos.html" data-i18n="footer.sos">SOS Legal Help</a></li>
+          <li><a href="about-us.html" data-i18n="footer.about">About Us</a></li>
+          <li><a href="contact-us.html" data-i18n="footer.contact">Contact Us</a></li>
+          <li><a href="faq.html" data-i18n="footer.faq">FAQ</a></li>
+          <li><a href="index.html#pricing" data-i18n="footer.pricing">Pricing</a></li>
+          <li><a href="blog.html" data-i18n="footer.blog">Blog</a></li>
+          <li><a href="lawyer-registration.html" data-i18n="footer.reg_lawyer">Register As Lawyer</a></li>
+          <li><a href="user-registration.html" data-i18n="footer.reg_user">Register As User</a></li>
+        </ul>
+      </div>
+
+      <!-- Practice Areas -->
+      <div>
+        <h6 class="footer-col-title" data-i18n="footer.col_areas">Practice Areas</h6>
+        <ul class="footer-col-links">
+          <li><a href="lawyers.html" data-i18n="footer.criminal">Criminal Law</a></li>
+          <li><a href="lawyers.html">Family & Divorce</a></li>
+          <li><a href="lawyers.html" data-i18n="footer.property">Property Law</a></li>
+          <li><a href="lawyers.html" data-i18n="footer.corporate">Corporate Law</a></li>
+          <li><a href="lawyers.html" data-i18n="footer.civil">Civil Disputes</a></li>
+          <li><a href="lawyers.html" data-i18n="footer.consumer">Consumer Rights</a></li>
+          <li><a href="lawyers.html" data-i18n="footer.labour">Labour Law</a></li>
+          <li><a href="lawyers.html" data-i18n="footer.cyber">Cyber Law</a></li>
+          <li><a href="lawyers.html" data-i18n="footer.cheque">Cheque Bounce</a></li>
+        </ul>
+      </div>
+
+      <!-- Legal -->
+      <div>
+        <h6 class="footer-col-title" data-i18n="footer.col_legal">Legal</h6>
+        <ul class="footer-col-links">
+          <li><a href="terms.html" data-i18n="footer.terms">Terms of Use</a></li>
+          <li><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a></li>
+          <li><a href="refund.html" data-i18n="footer.refund">Refund Policy</a></li>
+          <li><a href="lawyer-verification.html" data-i18n="footer.verif">Lawyer Verification</a></li>
+          <li><a href="disclaimer.html" data-i18n="footer.disclaimer">Platform Disclaimer</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Disclaimer -->
+  <div class="footer-disclaimer-bar">
+    <div class="container">
+      <p>DekhLaw is a technology platform facilitating discovery of lawyers and communication between users and independent enrolled advocates. DekhLaw is <strong>not a law firm</strong> and does not provide legal advice. Advocate listings are based on self-reported information verified at the time of approval. Users are strongly advised to independently verify a lawyer's current enrollment with the relevant State Bar Council. <a href="disclaimer.html" data-i18n="footer.full_disc">Full Disclaimer</a> &nbsp;|&nbsp; <a href="lawyer-verification.html" data-i18n="footer.verif_policy">Verification Policy</a></p>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="container">
+    <div class="footer-bottom-bar">
+      <span class="footer-copy" data-i18n="footer.copy">&copy; 2025 DekhLaw. All rights reserved.</span>
+      <div class="footer-bottom-links">
+        <a href="terms.html" data-i18n="footer.terms_short">Terms</a>
+        <a href="privacy.html" data-i18n="footer.privacy_short">Privacy</a>
+        <a href="refund.html" data-i18n="footer.refund_short">Refund</a>
+        <a href="disclaimer.html" data-i18n="footer.disc_short">Disclaimer</a>
+        <a href="contact-us.html" data-i18n="footer.contact_short">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/register-modal.js"></script>
+<script src="js/lang-selector.js"></script>
+<script src="js/api.js"></script>
+<script>
+  document.querySelectorAll('.filter-pill, .filter-pill-icon').forEach(function(pill) {
+    pill.addEventListener('click', function() {
+      document.querySelectorAll('.filter-pill, .filter-pill-icon').forEach(function(p) { p.classList.remove('active'); });
+      this.classList.add('active');
+    });
+  });
+</script>
+<script src="js/navbar.js"></script>
+<script src="js/i18n.js"></script>
+</body>
+</html>
